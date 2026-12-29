@@ -1,8 +1,8 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'Página Inicial',
-  description: 'Lista de nomes',
+  title: 'Em Construção - teste-ia',
+  description: 'Reconstruindo o teste-ia',
 };
 
 export default function RootLayout({ children }) {

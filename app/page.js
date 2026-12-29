@@ -1,18 +1,12 @@
-const names = [
-  'Eduardo',
-  'Webmaster',
-  'Criador de conteúdo',
-  'Inteligência artificial',
-];
-
 export default function Home() {
   return (
     <main className="container">
-      <ul className="name-list">
-        {names.map((name) => (
-          <li key={name}>{name}</li>
-        ))}
-      </ul>
+      <div className="badge">
+        <span className="dot" aria-hidden="true" />
+        <span>Em breve novidades</span>
+      </div>
+      <h1 className="title">Em Construção</h1>
+      <p className="subtitle">Reconstruindo o teste-ia</p>
     </main>
   );
 }
